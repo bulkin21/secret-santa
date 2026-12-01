@@ -3,3 +3,7 @@
 .delivered>svg{width:48px;height:48px;color:#916f38;animation:delivered 1.1s ease-out}@keyframes delivered{from{transform:translateY(45px) rotate(-12deg);opacity:0}to{transform:translateY(0) rotate(0);opacity:1}}
 
 .dialog-scrim{position:fixed;inset:0;z-index:100;background:#07170de8;display:grid;place-items:center;padding:20px}.confirm-dialog{max-width:520px;max-height:85vh;overflow:auto}.confirm-dialog h2{font-size:38px}
+
+/* Keep the gift and editorial title inside narrow phone viewports. */
+.garland{top:-55px}.present{width:min(300px,100%)}.parcel{left:6.66%;width:86.66%}.lid{left:3.33%;width:93.33%}.bow{left:25.33%}.recipient h1{overflow-wrap:anywhere}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(44px,15vw,60px)}.hero>div{min-width:0}.hero .lead{max-width:100%}.garland{top:-55px}}
