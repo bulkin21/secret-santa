@@ -1,0 +1,2 @@
+// Capture Auth parameters BEFORE HashRouter sees the URL. No token is logged.
+export function authParameters(href:string){const url=new URL(href),q=url.searchParams,h=new URLSearchParams(url.hash.slice(1));return {base:url.origin+url.pathname,code:q.get('code'),tokenHash:q.get('token_hash'),type:q.get('type')||h.get('type'),flow:q.get('flow'),accessToken:h.get('access_token'),refreshToken:h.get('refresh_token'),error:q.get('error')||h.get('error'),hasAuth:q.has('code')||q.has('token_hash')||h.has('access_token')||h.has('refresh_token')||q.has('error')||h.has('error')};}
